@@ -1,0 +1,214 @@
+{
+ "checkedAt": "2026-12-01T03:31:52.384Z",
+ "requestedUrls": [
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Cropped-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-Kids-Home-Replica-Full-Kit-7-Vini-Jr.-La-Liga",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Away-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey"
+ ],
+ "source": "gsc-api (Search Console urlInspection.index:inspect; ADC webmasters.readonly; StockxJersey only)",
+ "siteUrl": "sc-domain:stockxjersey.com",
+ "quotaBefore": {
+  "httpStatus": 404,
+  "body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 "
+ },
+ "raw": {
+  "structuredContent": {
+   "siteUrl": "sc-domain:stockxjersey.com",
+   "count": 5,
+   "succeeded": 5,
+   "failed": 0,
+   "skipped": 0,
+   "quotaExhausted": false,
+   "results": [
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-18T20:44:31Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=iCrcazePYJbJ0B9clJ3i2Q&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-18T20:44:31Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-29T01:53:13Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=68NxTXC-iFxY4PHd4rDPsA&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-29T01:53:13Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "referringUrls": [
+        "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Cropped-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-28T18:23:40Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Cropped-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Cropped-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=qw8HN7M2GpZRQ0kZrLEkPg&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-28T18:23:40Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Cropped-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Womens-Home-Cropped-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "referringUrls": [
+        "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-Kids-Home-Replica-Full-Kit-7-Vini-Jr.-La-Liga",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-18T17:32:23Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-Kids-Home-Replica-Full-Kit-7-Vini-Jr.-La-Liga",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-Kids-Home-Replica-Full-Kit-7-Vini-Jr.-La-Liga",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=bb6xxOfoiT6sO3B544jQCg&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-18T17:32:23Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-Kids-Home-Replica-Full-Kit-7-Vini-Jr.-La-Liga",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-Kids-Home-Replica-Full-Kit-7-Vini-Jr.-La-Liga",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "referringUrls": [
+        "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-La-Liga-Away-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "URL is unknown to Google",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "lastCrawlTime": "不适用",
+     "googleCanonical": "",
+     "userCanonical": "",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "referringUrls": [],
+     "sitemaps": [],
+     "crawledAs": null,
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=V9YKl_qZ8mHFDxsKmIABpg&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "URL is unknown to Google",
+       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+       "indexingState": "INDEXING_STATE_UNSPECIFIED",
+       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "stoppedReason": null
+}

@@ -1,0 +1,196 @@
+{
+ "checkedAt": "2026-12-01T03:37:46.836Z",
+ "requestedUrls": [
+  "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey---RODRIGO-16---Premier-League-Print",
+  "https://www.stockxjersey.com/Manchester-City-202627-Away-Womens-Fan-Version-Jersey---RODRIGO-16---Premier-League-Print",
+  "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Womens-Fan-Version-Jersey---RODRIGO-16",
+  "https://www.stockxjersey.com/Manchester-City-202627-Away-Kids-Fan-Version-Jersey---RODRIGO-16---Premier-League-Print",
+  "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Kids-Fan-Version-Jersey---RODRIGO-16"
+ ],
+ "source": "gsc-api (Search Console urlInspection.index:inspect; ADC webmasters.readonly; StockxJersey only)",
+ "siteUrl": "sc-domain:stockxjersey.com",
+ "quotaBefore": {
+  "httpStatus": 404,
+  "body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 "
+ },
+ "raw": {
+  "structuredContent": {
+   "siteUrl": "sc-domain:stockxjersey.com",
+   "count": 5,
+   "succeeded": 5,
+   "failed": 0,
+   "skipped": 0,
+   "quotaExhausted": false,
+   "results": [
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey---RODRIGO-16---Premier-League-Print",
+     "verdict": "NEUTRAL",
+     "coverageState": "URL is unknown to Google",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "lastCrawlTime": "不适用",
+     "googleCanonical": "",
+     "userCanonical": "",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "referringUrls": [],
+     "sitemaps": [],
+     "crawledAs": null,
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=4lb39PM9oEUSupA7z_todg&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "URL is unknown to Google",
+       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+       "indexingState": "INDEXING_STATE_UNSPECIFIED",
+       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-Away-Womens-Fan-Version-Jersey---RODRIGO-16---Premier-League-Print",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-13T14:12:13Z",
+     "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-Away-Womens-Fan-Version-Jersey---RODRIGO-16---Premier-League-Print",
+     "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-Away-Womens-Fan-Version-Jersey---RODRIGO-16---Premier-League-Print",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Manchester-City-jerseys/?page=4"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=DY0cVA-2D8okoPzuLTo7lQ&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-13T14:12:13Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-Away-Womens-Fan-Version-Jersey---RODRIGO-16---Premier-League-Print",
+       "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-Away-Womens-Fan-Version-Jersey---RODRIGO-16---Premier-League-Print",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Manchester-City-jerseys/?page=4"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Womens-Fan-Version-Jersey---RODRIGO-16",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-14T18:59:43Z",
+     "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Womens-Fan-Version-Jersey---RODRIGO-16",
+     "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Womens-Fan-Version-Jersey---RODRIGO-16",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=jZHyxxFCC5LI69pVXyZMmg&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-14T18:59:43Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Womens-Fan-Version-Jersey---RODRIGO-16",
+       "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Womens-Fan-Version-Jersey---RODRIGO-16",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-Away-Kids-Fan-Version-Jersey---RODRIGO-16---Premier-League-Print",
+     "verdict": "NEUTRAL",
+     "coverageState": "URL is unknown to Google",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "lastCrawlTime": "不适用",
+     "googleCanonical": "",
+     "userCanonical": "",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "referringUrls": [],
+     "sitemaps": [],
+     "crawledAs": null,
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=dyLOnuWgOqthclXMfy3ARg&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "URL is unknown to Google",
+       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+       "indexingState": "INDEXING_STATE_UNSPECIFIED",
+       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Kids-Fan-Version-Jersey---RODRIGO-16",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-06T03:41:03Z",
+     "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Kids-Fan-Version-Jersey---RODRIGO-16",
+     "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Kids-Fan-Version-Jersey---RODRIGO-16",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=5mCTfoFeBZksb_iHBbYiuQ&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-06T03:41:03Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Kids-Fan-Version-Jersey---RODRIGO-16",
+       "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Kids-Fan-Version-Jersey---RODRIGO-16",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "stoppedReason": null
+}

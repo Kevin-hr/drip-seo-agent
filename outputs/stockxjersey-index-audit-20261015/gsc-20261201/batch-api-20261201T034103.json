@@ -1,0 +1,90 @@
+{
+ "checkedAt": "2026-12-01T03:41:03.047Z",
+ "requestedUrls": [
+  "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+  "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Fan-Version-Jersey---CHERKI-10---Premier-League-Print"
+ ],
+ "source": "gsc-api (Search Console urlInspection.index:inspect; ADC webmasters.readonly; StockxJersey only)",
+ "siteUrl": "sc-domain:stockxjersey.com",
+ "quotaBefore": {
+  "httpStatus": 404,
+  "body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 "
+ },
+ "raw": {
+  "structuredContent": {
+   "siteUrl": "sc-domain:stockxjersey.com",
+   "count": 2,
+   "succeeded": 2,
+   "failed": 0,
+   "skipped": 0,
+   "quotaExhausted": false,
+   "results": [
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-07T21:52:21Z",
+     "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+     "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=G-FIlc4tzQ_mk8j3EeACdg&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-07T21:52:21Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+       "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Fan-Version-Jersey---CHERKI-10---Premier-League-Print",
+     "verdict": "NEUTRAL",
+     "coverageState": "Discovered - currently not indexed",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "lastCrawlTime": "不适用",
+     "googleCanonical": "",
+     "userCanonical": "",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "referringUrls": [],
+     "sitemaps": [],
+     "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=AfADfUflq02Ub0pgGPL2Mw&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Discovered - currently not indexed",
+       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+       "indexingState": "INDEXING_STATE_UNSPECIFIED",
+       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "stoppedReason": null
+}

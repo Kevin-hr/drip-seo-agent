@@ -1,0 +1,2291 @@
+{
+  "schema_version": 1,
+  "checkedAt": "2026-12-01T03:20:49.466Z",
+  "source": "Official Google Search Console API; existing ADC credentials",
+  "mode": "LIVE_API",
+  "site": "sc-domain:stockxjersey.com",
+  "target": "https://www.stockxjersey.com/",
+  "status": "COMPLETE",
+  "limits": [
+    "URL Inspection reports saved Google status, not a live test",
+    "No generic product-page request-indexing API is used",
+    "Missing query/date rows do not prove zero activity",
+    "Only finalized complete-day data is used"
+  ],
+  "inspection": {
+    "url": "https://www.stockxjersey.com/",
+    "httpStatus": 200,
+    "request": {
+      "inspectionUrl": "https://www.stockxjersey.com/",
+      "siteUrl": "sc-domain:stockxjersey.com",
+      "languageCode": "en"
+    },
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "robotsTxtState": "ALLOWED",
+    "indexingState": "INDEXING_ALLOWED",
+    "lastCrawlTime": "2026-11-30T23:04:22Z",
+    "pageFetchState": "SUCCESSFUL",
+    "googleCanonical": "https://www.stockxjersey.com/",
+    "userCanonical": "https://www.stockxjersey.com/",
+    "referringUrls": [
+      "https://www.stockxjersey.com/Manchester-United-Champions-League-Jerseys/",
+      "https://www.stockxjersey.com/Retro-Cristiano-Ronaldo-7-Manchester-United-2006-07-Home-Jersey---Premier-League-Title-Season-Authentic"
+    ],
+    "crawledAs": "MOBILE",
+    "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=enBcx4-Rr1c8GVAZp_a-AA&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-30T23:04:22Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://www.stockxjersey.com/",
+        "userCanonical": "https://www.stockxjersey.com/",
+        "referringUrls": [
+          "https://www.stockxjersey.com/Manchester-United-Champions-League-Jerseys/",
+          "https://www.stockxjersey.com/Retro-Cristiano-Ronaldo-7-Manchester-United-2006-07-Home-Jersey---Premier-League-Title-Season-Authentic"
+        ],
+        "crawledAs": "MOBILE"
+      },
+      "ampResult": {
+        "verdict": "PASS",
+        "ampUrl": "https://amp.stockxjersey.com/",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "AMP_INDEXING_ALLOWED",
+        "ampIndexStatusVerdict": "PASS",
+        "lastCrawlTime": "2026-11-30T23:04:52Z",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      "mobileUsabilityResult": {
+        "verdict": "VERDICT_UNSPECIFIED"
+      },
+      "richResultsResult": {
+        "verdict": "PASS",
+        "detectedItems": [
+          {
+            "richResultType": "Product snippets",
+            "items": [
+              {
+                "name": "Lamine Yamal #10 Barcelona 26/27 Away Replica Long Sleeve UCL – Fan Version"
+              },
+              {
+                "name": "Liverpool FC 26/27 Home Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Liverpool FC 26/27 Away Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Liverpool FC 26/27 Third Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "David Beckham #7 England 2002 Retro Long Sleeve"
+              },
+              {
+                "name": "Liverpool FC 26/27 Home Men&#39;s Jersey – Fan Version"
+              },
+              {
+                "name": "Manchester City 26/27 Home Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Manchester City 26/27 Away Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Manchester City 26/27 Third Men&#39;s Jersey - Player Version – Player Version"
+              },
+              {
+                "name": "Manchester City 26/27 Home Men&#39;s Fan Version Jersey"
+              },
+              {
+                "name": "Bayern Munich 26/27 Home Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Bayern Munich 26/27 Away Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Bayern Munich 26/27 Men UCL Jersey – Player Version"
+              },
+              {
+                "name": "Bayern Munich 26/27 Men UCL Jersey"
+              },
+              {
+                "name": "Barcelona x Olivia Rodrigo 25/26 Home Fan Jersey"
+              },
+              {
+                "name": "Man Utd 26/27 Third Men Fan Version Long Sleeve Jersey"
+              },
+              {
+                "name": "Barcelona 26/27 Home Fan Jersey"
+              },
+              {
+                "name": "PSG 26/27 Away Jersey – Player Version"
+              },
+              {
+                "name": "Barcelona x Kobe Bryant 26/27 Away Jersey"
+              },
+              {
+                "name": "Raphinha #11 Barcelona 26/27 Home Fan Jersey"
+              },
+              {
+                "name": "Barcelona 26/27 Home Jersey (Player Version)"
+              },
+              {
+                "name": "women&#39;s Barcelona 26/27 Away Jersey Fan Version"
+              },
+              {
+                "name": "Barcelona x Olivia Rodrigo 25/26 Home Fan Jersey"
+              },
+              {
+                "name": "Barcelona x Kobe 26/27 Away Jersey – Player Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Player Version"
+              },
+              {
+                "name": "Kylian Mbappé #10 Real Madrid 26/27 Away Long Sleeve Jersey"
+              },
+              {
+                "name": "Real Madrid 26/27 Away Player Version Jersey"
+              },
+              {
+                "name": "Real Madrid 26/27 Third – Player Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Soccer Jersey – Fan Version"
+              },
+              {
+                "name": "PSG 26/27 Home Player Version Soccer Jersey"
+              },
+              {
+                "name": "PSG 26/27 Away Jersey – Player Version"
+              },
+              {
+                "name": "PSG 26/27 Home Fan Version Soccer Jersey"
+              },
+              {
+                "name": "PSG 26/27 Stadium Away Jersey – Fan Version"
+              },
+              {
+                "name": "Barcelona x Olivia Rodrigo 25/26 Home Fan Jersey"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Soccer Jersey – Fan Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Away Long Sleeve – Player Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Long Sleeve  – Fan Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Away Player Version Jersey"
+              },
+              {
+                "name": "Real Madrid 26/27 Third  – Player Version"
+              },
+              {
+                "name": "PSG 26/27 Home Fan Version Soccer Jersey"
+              },
+              {
+                "name": "PSG 26/27 Away Replica Jersey #14 D.Doué UCL – Fan Version"
+              },
+              {
+                "name": "Liverpool FC 26/27 Home Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Liverpool FC 26/27 Away Men&#39;s Fan Version Jersey"
+              },
+              {
+                "name": "Inter Milan 26/27 Men&#39;s Home Fan Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Long Sleeve  – Fan Version"
+              },
+              {
+                "name": "Manchester City 26/27 Home Men&#39;s Fan Version Jersey"
+              },
+              {
+                "name": "Pedri #8 women&#39;s Barcelona 26/27 Away Jersey Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"aggregateRating\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"review\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Aston Villa 26/27 Long Sleeve Home Jersey-Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"review\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"aggregateRating\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "richResultType": "Merchant listings",
+            "items": [
+              {
+                "name": "Lamine Yamal #10 Barcelona 26/27 Away Replica Long Sleeve UCL – Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Liverpool FC 26/27 Home Men&#39;s Player Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Liverpool FC 26/27 Away Men&#39;s Player Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Liverpool FC 26/27 Third Men&#39;s Player Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "David Beckham #7 England 2002 Retro Long Sleeve",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Liverpool FC 26/27 Home Men&#39;s Jersey – Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Manchester City 26/27 Home Men&#39;s Player Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Manchester City 26/27 Away Men&#39;s Player Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Manchester City 26/27 Third Men&#39;s Jersey - Player Version – Player Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Manchester City 26/27 Home Men&#39;s Fan Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Bayern Munich 26/27 Home Men&#39;s Player Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Bayern Munich 26/27 Away Men&#39;s Player Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Bayern Munich 26/27 Men UCL Jersey – Player Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Bayern Munich 26/27 Men UCL Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Barcelona x Olivia Rodrigo 25/26 Home Fan Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Man Utd 26/27 Third Men Fan Version Long Sleeve Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Barcelona 26/27 Home Fan Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "PSG 26/27 Away Jersey – Player Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Barcelona x Kobe Bryant 26/27 Away Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Raphinha #11 Barcelona 26/27 Home Fan Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Pedri #8 women&#39;s Barcelona 26/27 Away Jersey Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Barcelona 26/27 Home Jersey (Player Version)",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "women&#39;s Barcelona 26/27 Away Jersey Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Barcelona x Olivia Rodrigo 25/26 Home Fan Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Barcelona x Kobe 26/27 Away Jersey – Player Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Real Madrid 26/27 Home Player Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Kylian Mbappé #10 Real Madrid 26/27 Away Long Sleeve Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Real Madrid 26/27 Away Player Version Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Real Madrid 26/27 Third – Player Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Real Madrid 26/27 Home Soccer Jersey – Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "PSG 26/27 Home Player Version Soccer Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "PSG 26/27 Away Jersey – Player Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "PSG 26/27 Home Fan Version Soccer Jersey",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "PSG 26/27 Stadium Away Jersey – Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Real Madrid 26/27 Away Long Sleeve – Player Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              },
+              {
+                "name": "Aston Villa 26/27 Long Sleeve Home Jersey-Fan Version",
+                "issues": [
+                  {
+                    "issueMessage": "Missing field \"description\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "No global identifier provided (e.g., gtin, brand)",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"shippingDetails\"",
+                    "severity": "WARNING"
+                  },
+                  {
+                    "issueMessage": "Missing field \"hasMerchantReturnPolicy\"",
+                    "severity": "WARNING"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "richResultType": "Review snippets",
+            "items": [
+              {
+                "name": "Lamine Yamal #10 Barcelona 26/27 Away Replica Long Sleeve UCL – Fan Version"
+              },
+              {
+                "name": "Liverpool FC 26/27 Home Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Liverpool FC 26/27 Away Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Liverpool FC 26/27 Third Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Liverpool FC 26/27 Home Men&#39;s Jersey – Fan Version"
+              },
+              {
+                "name": "Manchester City 26/27 Home Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Manchester City 26/27 Away Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "David Beckham #7 England 2002 Retro Long Sleeve"
+              },
+              {
+                "name": "Manchester City 26/27 Third Men&#39;s Jersey - Player Version – Player Version"
+              },
+              {
+                "name": "Manchester City 26/27 Home Men&#39;s Fan Version Jersey"
+              },
+              {
+                "name": "Bayern Munich 26/27 Home Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Bayern Munich 26/27 Away Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Bayern Munich 26/27 Men UCL Jersey – Player Version"
+              },
+              {
+                "name": "Bayern Munich 26/27 Men UCL Jersey"
+              },
+              {
+                "name": "Barcelona x Olivia Rodrigo 25/26 Home Fan Jersey"
+              },
+              {
+                "name": "Barcelona 26/27 Home Fan Jersey"
+              },
+              {
+                "name": "PSG 26/27 Away Jersey – Player Version"
+              },
+              {
+                "name": "Barcelona x Kobe Bryant 26/27 Away Jersey"
+              },
+              {
+                "name": "Man Utd 26/27 Third Men Fan Version Long Sleeve Jersey"
+              },
+              {
+                "name": "Raphinha #11 Barcelona 26/27 Home Fan Jersey"
+              },
+              {
+                "name": "Barcelona 26/27 Home Jersey (Player Version)"
+              },
+              {
+                "name": "women&#39;s Barcelona 26/27 Away Jersey Fan Version"
+              },
+              {
+                "name": "Barcelona x Olivia Rodrigo 25/26 Home Fan Jersey"
+              },
+              {
+                "name": "Barcelona x Kobe 26/27 Away Jersey – Player Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Player Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Away Player Version Jersey"
+              },
+              {
+                "name": "Real Madrid 26/27 Third – Player Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Soccer Jersey – Fan Version"
+              },
+              {
+                "name": "Kylian Mbappé #10 Real Madrid 26/27 Away Long Sleeve Jersey"
+              },
+              {
+                "name": "PSG 26/27 Home Player Version Soccer Jersey"
+              },
+              {
+                "name": "PSG 26/27 Away Jersey – Player Version"
+              },
+              {
+                "name": "PSG 26/27 Home Fan Version Soccer Jersey"
+              },
+              {
+                "name": "PSG 26/27 Stadium Away Jersey – Fan Version"
+              },
+              {
+                "name": "Barcelona x Olivia Rodrigo 25/26 Home Fan Jersey"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Soccer Jersey – Fan Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Long Sleeve  – Fan Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Away Player Version Jersey"
+              },
+              {
+                "name": "Real Madrid 26/27 Away Long Sleeve – Player Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Third  – Player Version"
+              },
+              {
+                "name": "PSG 26/27 Home Fan Version Soccer Jersey"
+              },
+              {
+                "name": "PSG 26/27 Away Replica Jersey #14 D.Doué UCL – Fan Version"
+              },
+              {
+                "name": "Liverpool FC 26/27 Home Men&#39;s Player Version Jersey"
+              },
+              {
+                "name": "Liverpool FC 26/27 Away Men&#39;s Fan Version Jersey"
+              },
+              {
+                "name": "Inter Milan 26/27 Men&#39;s Home Fan Version"
+              },
+              {
+                "name": "Real Madrid 26/27 Home Long Sleeve  – Fan Version"
+              },
+              {
+                "name": "Manchester City 26/27 Home Men&#39;s Fan Version Jersey"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "dataAvailability": {
+    "request": {
+      "startDate": "2026-10-25",
+      "endDate": "2026-11-29",
+      "dimensions": [
+        "date"
+      ],
+      "type": "web",
+      "dataState": "all",
+      "rowLimit": 25000
+    },
+    "httpStatus": 200,
+    "response": {
+      "rows": [
+        {
+          "keys": [
+            "2026-10-25"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 2.5
+        },
+        {
+          "keys": [
+            "2026-10-26"
+          ],
+          "clicks": 2,
+          "impressions": 5,
+          "ctr": 0.4,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-10-27"
+          ],
+          "clicks": 6,
+          "impressions": 13,
+          "ctr": 0.46153846153846156,
+          "position": 3.3076923076923075
+        },
+        {
+          "keys": [
+            "2026-10-28"
+          ],
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        {
+          "keys": [
+            "2026-10-29"
+          ],
+          "clicks": 6,
+          "impressions": 9,
+          "ctr": 0.6666666666666666,
+          "position": 2
+        },
+        {
+          "keys": [
+            "2026-10-30"
+          ],
+          "clicks": 2,
+          "impressions": 3,
+          "ctr": 0.6666666666666666,
+          "position": 2.333333333333333
+        },
+        {
+          "keys": [
+            "2026-10-31"
+          ],
+          "clicks": 9,
+          "impressions": 10,
+          "ctr": 0.9,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-01"
+          ],
+          "clicks": 7,
+          "impressions": 12,
+          "ctr": 0.5833333333333334,
+          "position": 1.0833333333333333
+        },
+        {
+          "keys": [
+            "2026-11-02"
+          ],
+          "clicks": 2,
+          "impressions": 2,
+          "ctr": 1,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-03"
+          ],
+          "clicks": 10,
+          "impressions": 12,
+          "ctr": 0.8333333333333334,
+          "position": 1.25
+        },
+        {
+          "keys": [
+            "2026-11-04"
+          ],
+          "clicks": 4,
+          "impressions": 10,
+          "ctr": 0.4,
+          "position": 3.5
+        },
+        {
+          "keys": [
+            "2026-11-05"
+          ],
+          "clicks": 10,
+          "impressions": 15,
+          "ctr": 0.6666666666666666,
+          "position": 1.0666666666666667
+        },
+        {
+          "keys": [
+            "2026-11-06"
+          ],
+          "clicks": 8,
+          "impressions": 15,
+          "ctr": 0.5333333333333333,
+          "position": 1.0666666666666667
+        },
+        {
+          "keys": [
+            "2026-11-07"
+          ],
+          "clicks": 11,
+          "impressions": 16,
+          "ctr": 0.6875,
+          "position": 1.9375
+        },
+        {
+          "keys": [
+            "2026-11-08"
+          ],
+          "clicks": 4,
+          "impressions": 9,
+          "ctr": 0.4444444444444444,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-09"
+          ],
+          "clicks": 4,
+          "impressions": 8,
+          "ctr": 0.5,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-10"
+          ],
+          "clicks": 32,
+          "impressions": 43,
+          "ctr": 0.7441860465116279,
+          "position": 1.3255813953488373
+        },
+        {
+          "keys": [
+            "2026-11-11"
+          ],
+          "clicks": 37,
+          "impressions": 53,
+          "ctr": 0.6981132075471698,
+          "position": 1.150943396226415
+        },
+        {
+          "keys": [
+            "2026-11-12"
+          ],
+          "clicks": 23,
+          "impressions": 31,
+          "ctr": 0.7419354838709677,
+          "position": 2
+        },
+        {
+          "keys": [
+            "2026-11-13"
+          ],
+          "clicks": 13,
+          "impressions": 24,
+          "ctr": 0.5416666666666666,
+          "position": 1.7916666666666665
+        },
+        {
+          "keys": [
+            "2026-11-14"
+          ],
+          "clicks": 14,
+          "impressions": 20,
+          "ctr": 0.7,
+          "position": 1.05
+        },
+        {
+          "keys": [
+            "2026-11-15"
+          ],
+          "clicks": 7,
+          "impressions": 14,
+          "ctr": 0.5,
+          "position": 1.2857142857142856
+        },
+        {
+          "keys": [
+            "2026-11-16"
+          ],
+          "clicks": 9,
+          "impressions": 16,
+          "ctr": 0.5625,
+          "position": 1.5625
+        },
+        {
+          "keys": [
+            "2026-11-17"
+          ],
+          "clicks": 9,
+          "impressions": 13,
+          "ctr": 0.6923076923076923,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-18"
+          ],
+          "clicks": 6,
+          "impressions": 10,
+          "ctr": 0.6,
+          "position": 1.4
+        },
+        {
+          "keys": [
+            "2026-11-19"
+          ],
+          "clicks": 8,
+          "impressions": 14,
+          "ctr": 0.5714285714285714,
+          "position": 1.6428571428571428
+        },
+        {
+          "keys": [
+            "2026-11-20"
+          ],
+          "clicks": 6,
+          "impressions": 8,
+          "ctr": 0.75,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-21"
+          ],
+          "clicks": 10,
+          "impressions": 18,
+          "ctr": 0.5555555555555556,
+          "position": 1.3333333333333333
+        },
+        {
+          "keys": [
+            "2026-11-22"
+          ],
+          "clicks": 17,
+          "impressions": 22,
+          "ctr": 0.7727272727272727,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-23"
+          ],
+          "clicks": 18,
+          "impressions": 25,
+          "ctr": 0.72,
+          "position": 1.04
+        },
+        {
+          "keys": [
+            "2026-11-24"
+          ],
+          "clicks": 18,
+          "impressions": 32,
+          "ctr": 0.5625,
+          "position": 2.09375
+        },
+        {
+          "keys": [
+            "2026-11-25"
+          ],
+          "clicks": 12,
+          "impressions": 22,
+          "ctr": 0.5454545454545454,
+          "position": 1.0454545454545454
+        },
+        {
+          "keys": [
+            "2026-11-26"
+          ],
+          "clicks": 14,
+          "impressions": 19,
+          "ctr": 0.7368421052631579,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-27"
+          ],
+          "clicks": 19,
+          "impressions": 26,
+          "ctr": 0.7307692307692307,
+          "position": 1.2307692307692308
+        },
+        {
+          "keys": [
+            "2026-11-28"
+          ],
+          "clicks": 16,
+          "impressions": 29,
+          "ctr": 0.5517241379310345,
+          "position": 1.7241379310344827
+        },
+        {
+          "keys": [
+            "2026-11-29"
+          ],
+          "clicks": 10,
+          "impressions": 19,
+          "ctr": 0.5263157894736842,
+          "position": 1.736842105263158
+        }
+      ],
+      "responseAggregationType": "byProperty"
+    }
+  },
+  "finalAvailability": {
+    "request": {
+      "startDate": "2026-10-25",
+      "endDate": "2026-11-29",
+      "dimensions": [
+        "date"
+      ],
+      "type": "web",
+      "dataState": "final",
+      "rowLimit": 25000
+    },
+    "httpStatus": 200,
+    "response": {
+      "rows": [
+        {
+          "keys": [
+            "2026-10-25"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 2.5
+        },
+        {
+          "keys": [
+            "2026-10-26"
+          ],
+          "clicks": 2,
+          "impressions": 5,
+          "ctr": 0.4,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-10-27"
+          ],
+          "clicks": 6,
+          "impressions": 13,
+          "ctr": 0.46153846153846156,
+          "position": 3.3076923076923075
+        },
+        {
+          "keys": [
+            "2026-10-28"
+          ],
+          "clicks": 0,
+          "impressions": 0,
+          "ctr": 0,
+          "position": 0
+        },
+        {
+          "keys": [
+            "2026-10-29"
+          ],
+          "clicks": 6,
+          "impressions": 9,
+          "ctr": 0.6666666666666666,
+          "position": 2
+        },
+        {
+          "keys": [
+            "2026-10-30"
+          ],
+          "clicks": 2,
+          "impressions": 3,
+          "ctr": 0.6666666666666666,
+          "position": 2.333333333333333
+        },
+        {
+          "keys": [
+            "2026-10-31"
+          ],
+          "clicks": 9,
+          "impressions": 10,
+          "ctr": 0.9,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-01"
+          ],
+          "clicks": 7,
+          "impressions": 12,
+          "ctr": 0.5833333333333334,
+          "position": 1.0833333333333333
+        },
+        {
+          "keys": [
+            "2026-11-02"
+          ],
+          "clicks": 2,
+          "impressions": 2,
+          "ctr": 1,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-03"
+          ],
+          "clicks": 10,
+          "impressions": 12,
+          "ctr": 0.8333333333333334,
+          "position": 1.25
+        },
+        {
+          "keys": [
+            "2026-11-04"
+          ],
+          "clicks": 4,
+          "impressions": 10,
+          "ctr": 0.4,
+          "position": 3.5
+        },
+        {
+          "keys": [
+            "2026-11-05"
+          ],
+          "clicks": 10,
+          "impressions": 15,
+          "ctr": 0.6666666666666666,
+          "position": 1.0666666666666667
+        },
+        {
+          "keys": [
+            "2026-11-06"
+          ],
+          "clicks": 8,
+          "impressions": 15,
+          "ctr": 0.5333333333333333,
+          "position": 1.0666666666666667
+        },
+        {
+          "keys": [
+            "2026-11-07"
+          ],
+          "clicks": 11,
+          "impressions": 16,
+          "ctr": 0.6875,
+          "position": 1.9375
+        },
+        {
+          "keys": [
+            "2026-11-08"
+          ],
+          "clicks": 4,
+          "impressions": 9,
+          "ctr": 0.4444444444444444,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-09"
+          ],
+          "clicks": 4,
+          "impressions": 8,
+          "ctr": 0.5,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-10"
+          ],
+          "clicks": 32,
+          "impressions": 43,
+          "ctr": 0.7441860465116279,
+          "position": 1.3255813953488373
+        },
+        {
+          "keys": [
+            "2026-11-11"
+          ],
+          "clicks": 37,
+          "impressions": 53,
+          "ctr": 0.6981132075471698,
+          "position": 1.150943396226415
+        },
+        {
+          "keys": [
+            "2026-11-12"
+          ],
+          "clicks": 23,
+          "impressions": 31,
+          "ctr": 0.7419354838709677,
+          "position": 2
+        },
+        {
+          "keys": [
+            "2026-11-13"
+          ],
+          "clicks": 13,
+          "impressions": 24,
+          "ctr": 0.5416666666666666,
+          "position": 1.7916666666666665
+        },
+        {
+          "keys": [
+            "2026-11-14"
+          ],
+          "clicks": 14,
+          "impressions": 20,
+          "ctr": 0.7,
+          "position": 1.05
+        },
+        {
+          "keys": [
+            "2026-11-15"
+          ],
+          "clicks": 7,
+          "impressions": 14,
+          "ctr": 0.5,
+          "position": 1.2857142857142856
+        },
+        {
+          "keys": [
+            "2026-11-16"
+          ],
+          "clicks": 9,
+          "impressions": 16,
+          "ctr": 0.5625,
+          "position": 1.5625
+        },
+        {
+          "keys": [
+            "2026-11-17"
+          ],
+          "clicks": 9,
+          "impressions": 13,
+          "ctr": 0.6923076923076923,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-18"
+          ],
+          "clicks": 6,
+          "impressions": 10,
+          "ctr": 0.6,
+          "position": 1.4
+        },
+        {
+          "keys": [
+            "2026-11-19"
+          ],
+          "clicks": 8,
+          "impressions": 14,
+          "ctr": 0.5714285714285714,
+          "position": 1.6428571428571428
+        },
+        {
+          "keys": [
+            "2026-11-20"
+          ],
+          "clicks": 6,
+          "impressions": 8,
+          "ctr": 0.75,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-21"
+          ],
+          "clicks": 10,
+          "impressions": 18,
+          "ctr": 0.5555555555555556,
+          "position": 1.3333333333333333
+        },
+        {
+          "keys": [
+            "2026-11-22"
+          ],
+          "clicks": 17,
+          "impressions": 22,
+          "ctr": 0.7727272727272727,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-23"
+          ],
+          "clicks": 18,
+          "impressions": 25,
+          "ctr": 0.72,
+          "position": 1.04
+        },
+        {
+          "keys": [
+            "2026-11-24"
+          ],
+          "clicks": 18,
+          "impressions": 32,
+          "ctr": 0.5625,
+          "position": 2.09375
+        },
+        {
+          "keys": [
+            "2026-11-25"
+          ],
+          "clicks": 12,
+          "impressions": 22,
+          "ctr": 0.5454545454545454,
+          "position": 1.0454545454545454
+        },
+        {
+          "keys": [
+            "2026-11-26"
+          ],
+          "clicks": 14,
+          "impressions": 19,
+          "ctr": 0.7368421052631579,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-27"
+          ],
+          "clicks": 19,
+          "impressions": 26,
+          "ctr": 0.7307692307692307,
+          "position": 1.2307692307692308
+        },
+        {
+          "keys": [
+            "2026-11-28"
+          ],
+          "clicks": 16,
+          "impressions": 29,
+          "ctr": 0.5517241379310345,
+          "position": 1.7241379310344827
+        },
+        {
+          "keys": [
+            "2026-11-29"
+          ],
+          "clicks": 10,
+          "impressions": 19,
+          "ctr": 0.5263157894736842,
+          "position": 1.736842105263158
+        }
+      ],
+      "responseAggregationType": "byProperty"
+    }
+  },
+  "period": {
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-29",
+    "days": 28,
+    "timeZone": "America/Los_Angeles",
+    "dataState": "final",
+    "firstIncompleteDate": null,
+    "derivedFrom": "latest returned final-data date"
+  },
+  "pageTotal": {
+    "request": {
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-29",
+      "type": "web",
+      "dataState": "final",
+      "dimensionFilterGroups": [
+        {
+          "groupType": "and",
+          "filters": [
+            {
+              "dimension": "page",
+              "operator": "equals",
+              "expression": "https://www.stockxjersey.com/"
+            }
+          ]
+        }
+      ],
+      "aggregationType": "auto",
+      "rowLimit": 25000
+    },
+    "httpStatus": 200,
+    "response": {
+      "rows": [
+        {
+          "clicks": 347,
+          "impressions": 541,
+          "ctr": 0.6414048059149723,
+          "position": 1.4288354898336415
+        }
+      ],
+      "responseAggregationType": "byPage"
+    }
+  },
+  "pageQueries": {
+    "request": {
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-29",
+      "type": "web",
+      "dataState": "final",
+      "dimensionFilterGroups": [
+        {
+          "groupType": "and",
+          "filters": [
+            {
+              "dimension": "page",
+              "operator": "equals",
+              "expression": "https://www.stockxjersey.com/"
+            }
+          ]
+        }
+      ],
+      "aggregationType": "auto",
+      "rowLimit": 25000,
+      "dimensions": [
+        "query"
+      ]
+    },
+    "httpStatus": 200,
+    "response": {
+      "rows": [
+        {
+          "keys": [
+            "stockxjersey"
+          ],
+          "clicks": 301,
+          "impressions": 407,
+          "ctr": 0.7395577395577395,
+          "position": 1.076167076167076
+        },
+        {
+          "keys": [
+            "stockxjersey.com"
+          ],
+          "clicks": 12,
+          "impressions": 12,
+          "ctr": 1,
+          "position": 1
+        },
+        {
+          "keys": [
+            "is there a size chart"
+          ],
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1,
+          "position": 1
+        },
+        {
+          "keys": [
+            "open the website"
+          ],
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1,
+          "position": 1
+        },
+        {
+          "keys": [
+            "stockxjerseys"
+          ],
+          "clicks": 1,
+          "impressions": 2,
+          "ctr": 0.5,
+          "position": 3.5
+        },
+        {
+          "keys": [
+            "i can’t find the site"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 3
+        },
+        {
+          "keys": [
+            "im in australia"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "keys": [
+            "stock x jersey"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 5.75
+        },
+        {
+          "keys": [
+            "stock x jerseys"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 8.666666666666668
+        },
+        {
+          "keys": [
+            "stockx jersey"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "keys": [
+            "stockx jerseys"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 8.25
+        }
+      ],
+      "responseAggregationType": "byPage"
+    }
+  },
+  "pageDates": {
+    "request": {
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-29",
+      "type": "web",
+      "dataState": "final",
+      "dimensionFilterGroups": [
+        {
+          "groupType": "and",
+          "filters": [
+            {
+              "dimension": "page",
+              "operator": "equals",
+              "expression": "https://www.stockxjersey.com/"
+            }
+          ]
+        }
+      ],
+      "aggregationType": "auto",
+      "rowLimit": 25000,
+      "dimensions": [
+        "date"
+      ]
+    },
+    "httpStatus": 200,
+    "response": {
+      "rows": [
+        {
+          "keys": [
+            "2026-11-02"
+          ],
+          "clicks": 2,
+          "impressions": 2,
+          "ctr": 1,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-03"
+          ],
+          "clicks": 10,
+          "impressions": 12,
+          "ctr": 0.8333333333333334,
+          "position": 1.25
+        },
+        {
+          "keys": [
+            "2026-11-04"
+          ],
+          "clicks": 4,
+          "impressions": 10,
+          "ctr": 0.4,
+          "position": 3.5
+        },
+        {
+          "keys": [
+            "2026-11-05"
+          ],
+          "clicks": 10,
+          "impressions": 15,
+          "ctr": 0.6666666666666666,
+          "position": 1.0666666666666667
+        },
+        {
+          "keys": [
+            "2026-11-06"
+          ],
+          "clicks": 7,
+          "impressions": 15,
+          "ctr": 0.4666666666666667,
+          "position": 1.2666666666666666
+        },
+        {
+          "keys": [
+            "2026-11-07"
+          ],
+          "clicks": 11,
+          "impressions": 16,
+          "ctr": 0.6875,
+          "position": 1.9375
+        },
+        {
+          "keys": [
+            "2026-11-08"
+          ],
+          "clicks": 2,
+          "impressions": 7,
+          "ctr": 0.2857142857142857,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-09"
+          ],
+          "clicks": 4,
+          "impressions": 8,
+          "ctr": 0.5,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-10"
+          ],
+          "clicks": 32,
+          "impressions": 43,
+          "ctr": 0.7441860465116279,
+          "position": 1.3255813953488373
+        },
+        {
+          "keys": [
+            "2026-11-11"
+          ],
+          "clicks": 37,
+          "impressions": 53,
+          "ctr": 0.6981132075471698,
+          "position": 1.169811320754717
+        },
+        {
+          "keys": [
+            "2026-11-12"
+          ],
+          "clicks": 23,
+          "impressions": 31,
+          "ctr": 0.7419354838709677,
+          "position": 2
+        },
+        {
+          "keys": [
+            "2026-11-13"
+          ],
+          "clicks": 12,
+          "impressions": 22,
+          "ctr": 0.5454545454545454,
+          "position": 1.8636363636363638
+        },
+        {
+          "keys": [
+            "2026-11-14"
+          ],
+          "clicks": 14,
+          "impressions": 20,
+          "ctr": 0.7,
+          "position": 1.05
+        },
+        {
+          "keys": [
+            "2026-11-15"
+          ],
+          "clicks": 7,
+          "impressions": 14,
+          "ctr": 0.5,
+          "position": 1.2857142857142856
+        },
+        {
+          "keys": [
+            "2026-11-16"
+          ],
+          "clicks": 9,
+          "impressions": 16,
+          "ctr": 0.5625,
+          "position": 1.5625
+        },
+        {
+          "keys": [
+            "2026-11-17"
+          ],
+          "clicks": 9,
+          "impressions": 13,
+          "ctr": 0.6923076923076923,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-18"
+          ],
+          "clicks": 6,
+          "impressions": 10,
+          "ctr": 0.6,
+          "position": 1.4
+        },
+        {
+          "keys": [
+            "2026-11-19"
+          ],
+          "clicks": 8,
+          "impressions": 14,
+          "ctr": 0.5714285714285714,
+          "position": 1.6428571428571428
+        },
+        {
+          "keys": [
+            "2026-11-20"
+          ],
+          "clicks": 6,
+          "impressions": 8,
+          "ctr": 0.75,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-21"
+          ],
+          "clicks": 10,
+          "impressions": 18,
+          "ctr": 0.5555555555555556,
+          "position": 1.3333333333333333
+        },
+        {
+          "keys": [
+            "2026-11-22"
+          ],
+          "clicks": 17,
+          "impressions": 22,
+          "ctr": 0.7727272727272727,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-23"
+          ],
+          "clicks": 18,
+          "impressions": 25,
+          "ctr": 0.72,
+          "position": 1.04
+        },
+        {
+          "keys": [
+            "2026-11-24"
+          ],
+          "clicks": 18,
+          "impressions": 32,
+          "ctr": 0.5625,
+          "position": 2.09375
+        },
+        {
+          "keys": [
+            "2026-11-25"
+          ],
+          "clicks": 12,
+          "impressions": 22,
+          "ctr": 0.5454545454545454,
+          "position": 1.0454545454545454
+        },
+        {
+          "keys": [
+            "2026-11-26"
+          ],
+          "clicks": 14,
+          "impressions": 19,
+          "ctr": 0.7368421052631579,
+          "position": 1
+        },
+        {
+          "keys": [
+            "2026-11-27"
+          ],
+          "clicks": 19,
+          "impressions": 26,
+          "ctr": 0.7307692307692307,
+          "position": 1.2307692307692308
+        },
+        {
+          "keys": [
+            "2026-11-28"
+          ],
+          "clicks": 16,
+          "impressions": 29,
+          "ctr": 0.5517241379310345,
+          "position": 1.7241379310344827
+        },
+        {
+          "keys": [
+            "2026-11-29"
+          ],
+          "clicks": 10,
+          "impressions": 19,
+          "ctr": 0.5263157894736842,
+          "position": 1.736842105263158
+        }
+      ],
+      "responseAggregationType": "byPage"
+    }
+  },
+  "summary": {
+    "impressions": 541,
+    "clicks": 347,
+    "position": 1.4288354898336415,
+    "status": "REPORTED"
+  }
+}

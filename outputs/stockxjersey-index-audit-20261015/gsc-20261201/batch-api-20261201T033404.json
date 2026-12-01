@@ -1,0 +1,225 @@
+{
+ "checkedAt": "2026-12-01T03:34:04.787Z",
+ "requestedUrls": [
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey"
+ ],
+ "source": "gsc-api (Search Console urlInspection.index:inspect; ADC webmasters.readonly; StockxJersey only)",
+ "siteUrl": "sc-domain:stockxjersey.com",
+ "quotaBefore": {
+  "httpStatus": 404,
+  "body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 "
+ },
+ "raw": {
+  "structuredContent": {
+   "siteUrl": "sc-domain:stockxjersey.com",
+   "count": 5,
+   "succeeded": 5,
+   "failed": 0,
+   "skipped": 0,
+   "quotaExhausted": false,
+   "results": [
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-15T21:10:53Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Best-Sellers/"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=0AmFNqbs4XDrGr121Xf1pA&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-15T21:10:53Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "referringUrls": [
+        "https://www.stockxjersey.com/Best-Sellers/"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-06T01:11:24Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Real-Madrid-Champions-League-Jerseys/?page=6"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=Fg9PQQOREsZ93PTapzTXpw&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-06T01:11:24Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "referringUrls": [
+        "https://www.stockxjersey.com/Real-Madrid-Champions-League-Jerseys/?page=6"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-03T02:32:11Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Real-Madrid-Champions-League-Jerseys/?page=6"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=-rEPAEfOwn24x0U056MGJA&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-03T02:32:11Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Home-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "referringUrls": [
+        "https://www.stockxjersey.com/Real-Madrid-Champions-League-Jerseys/?page=6"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-11-22T08:57:56Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Real-Madrid-Champions-League-Jerseys/?page=6",
+      "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=2"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=hkkad7rYWuEy1d51LmrKGw&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-11-22T08:57:56Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Real-Madrid-Champions-League-Jerseys/?page=6",
+        "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=2"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-17T07:44:58Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=2"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=T5jcFGSfbWy7ihTbyRlz8A&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-17T07:44:58Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Home-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=2"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "stoppedReason": null
+}

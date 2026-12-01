@@ -1,0 +1,130 @@
+{
+  "runId": "run-20261201-1100-stockxjersey",
+  "targetSite": "https://www.stockxjersey.com/",
+  "scDomainProperty": "sc-domain:stockxjersey.com",
+  "observedAt": "2026-12-01T03:41:20Z",
+  "status": "stopped_at_clean_breakpoint",
+  "scopeNote": "StockxJersey only. The dripsneakers.org task and its 7212 frozen URLs, 16709 known URLs and 131 indexed count are separate and were not touched.",
+  "sourceOfTruth": {
+    "workingDirectory": "outputs/stockxjersey-index-audit-20261015",
+    "priorRunDirectory": "index-growth-10-20261030",
+    "frozenInventory": "inventory-frozen.json",
+    "frozenCount": 4166,
+    "frozenSha256": "d7d698c1feecf34b3c6405259292e5dd615c0cce10306efed1bdf44d4abcd51f",
+    "frozenUnchanged": true,
+    "nextInventory": "inventory-next.json",
+    "nextCount": 636,
+    "knownTotal": 4802
+  },
+  "processCheck": {
+    "checkedAt": "2026-12-01T03:13:36.8555848Z",
+    "matchingBackgroundJobs": 0,
+    "matchingNames": "crawl-public/crawl-origin/crawl-fetch/audit-current/gsc-api-inspect/cdp-proxy/stockxjersey-index/reconcile-sources",
+    "restartedOrTerminatedAnyProcess": false,
+    "note": "No prior StockxJersey background job was alive; no duplicate job was started and no process was terminated."
+  },
+  "channels": {
+    "officialGscConnector": {
+      "availableInThisSession": false,
+      "evidence": "search_plugins returned no GSC connector; WorkBuddy browser opened the Google sign-in page for sc-domain:stockxjersey.com, so UI report reading was unavailable."
+    },
+    "officialGscApi": {
+      "available": true,
+      "method": "existing authorized_user ADC, HTTPS CONNECT through 127.0.0.1:7897, quota project from ADC",
+      "validation": "gsc-20261201/official-homepage-baseline-20261201.json status COMPLETE",
+      "script": "gsc-api-inspect-stockxjersey.mjs",
+      "proxyPortNotStored": true
+    },
+    "webCrawl": {
+      "used": false,
+      "reason": "Existing web.jsonl already has 4802/4802 no-error records from 2026-10-15 to 2026-10-20; no live crawl was required to close this run. No new tab recovery file was created."
+    }
+  },
+  "webEvidence": {
+    "knownUrls": 4802,
+    "records": 4802,
+    "missing": 0,
+    "fetchFailures": 0,
+    "non200Responses": 9,
+    "note": "Nine non-200 responses remain real defects; they were not removed from the denominator and no new crawl was launched."
+  },
+  "googleInspection": {
+    "priorValidUnique": 4706,
+    "thisRun": {
+      "requested": 100,
+      "succeeded": 98,
+      "failed": 2,
+      "skipped": 0,
+      "timedOut": 2,
+      "timeoutsRetiredAndRetriedSuccessfully": 2,
+      "validUnique": 96,
+      "firstCheckBatches": 20,
+      "retryBatches": 1,
+      "batchSize": 5,
+      "reasonForSmallBatches": "25-row requests were terminated by the execution environment before writing evidence; five-row batches completed. Failed and timed-out rows were preserved and later checked once with a longer deadline.",
+      "rawEvidenceDir": "gsc-20261201",
+      "duplicateEffectiveReturnCheck": {
+        "count": 2,
+        "confirmed": true,
+        "urls": [
+          "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+          "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Fan-Version-Jersey---CHERKI-10---Premier-League-Print"
+        ],
+        "cause": "The retry batch was built from a stale pending snapshot instead of recomputing the pending set; by the time the retry ran, both URLs already had a valid NEUTRAL return from an earlier batch in this same run.",
+        "impact": "Both extra calls returned NEUTRAL, identical to the earlier valid return. No indexing verdict changed; 2 extra quota units were consumed. No failure or valid record was deleted or rewritten.",
+        "guidance": "Recompute the pending set from all gsc-20261201 batch files immediately before every batch; never reuse a cached pending list for retries."
+      }
+    },
+    "validUniqueNow": 4802,
+    "pendingNow": 0,
+    "verdictsNow": { "PASS": 370, "NEUTRAL": 4432 },
+    "passSelfCanonical": 370,
+    "newlyIndexedThisRun": 1,
+    "newlyIndexedUrl": "https://www.stockxjersey.com/",
+    "newlyIndexedEvidence": "gsc-20261201/official-homepage-baseline-20261201.json",
+    "baselinePassCount": 369,
+    "targetedSubmissionFollowup": {
+      "file": "index-growth-10-20261030/STATUS.json",
+      "acceptedRequests": 10,
+      "verifiedNewIndexed": 0,
+      "note": "Ten 2026-10-30 submissions remain unverified; accepted requests are not counted as indexing."
+    }
+  },
+  "indexingReport": {
+    "available": false,
+    "status": "BLOCKED_NO_OFFICIAL_UI_READER",
+    "reason": "The session has no usable GSC connector and the browser lands on Google sign-in. There is no public API for the site-wide Pages indexing total. Search Analytics summary is not a substitute.",
+    "officialApiWindow": {
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-29",
+      "timeZone": "America/Los_Angeles",
+      "dataState": "final",
+      "firstIncompleteDate": null,
+      "source": "gsc-20261201/official-homepage-baseline-20261201.json"
+    },
+    "siteWideIndexedCount": null,
+    "siteWideIndexedDataDate": null,
+    "dailyNetGrowth": "unverified",
+    "growthTargetMet": false,
+    "note": "The +1 is a per-URL first-check result with a saved lastCrawlTime, not a verified whole-site daily net increase."
+  },
+  "acceptance": {
+    "coverageReport": "coverage.json",
+    "fullSiteVerification": "INCOMPLETE",
+    "reasons": [
+      "site-wide Pages indexing report unavailable",
+      "nine non-200 URLs remain unresolved",
+      "backend and public sources were not refreshed this session",
+      "ten submitted product URLs remain unverified"
+    ]
+  },
+  "safety": {
+    "storeWrites": 0,
+    "onlineChanges": 0,
+    "authorizationUsed": false,
+    "mockedResults": 0,
+    "deletedFailureRecords": 0,
+    "denominatorShrunk": false,
+    "acceptanceRelaxed": false
+  }
+}

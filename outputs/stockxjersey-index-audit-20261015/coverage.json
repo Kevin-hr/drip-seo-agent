@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-01T03:41:08.471Z",
+  "scope": "Frozen public URL v1; backend and additional candidates preserved separately in inventory-next.json.",
+  "inventory": 4166,
+  "nextVersionCandidates": 636,
+  "webChecked": 4166,
+  "webFailed": 0,
+  "webPending": 0,
+  "gscChecked": 4166,
+  "gscPending": 0,
+  "indexed": 394,
+  "exceptions": 3773,
+  "nextWebChecked": 636,
+  "nextWebFailed": 0,
+  "nextWebPending": 0,
+  "nextGscChecked": 636,
+  "allKnown": 4802
+}

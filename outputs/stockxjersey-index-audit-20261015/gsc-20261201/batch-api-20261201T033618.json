@@ -1,0 +1,203 @@
+{
+ "checkedAt": "2026-12-01T03:36:18.137Z",
+ "requestedUrls": [
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Away-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Away-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Away-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Away-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+  "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Womens-Away-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey"
+ ],
+ "source": "gsc-api (Search Console urlInspection.index:inspect; ADC webmasters.readonly; StockxJersey only)",
+ "siteUrl": "sc-domain:stockxjersey.com",
+ "quotaBefore": {
+  "httpStatus": 404,
+  "body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 "
+ },
+ "raw": {
+  "structuredContent": {
+   "siteUrl": "sc-domain:stockxjersey.com",
+   "count": 5,
+   "succeeded": 5,
+   "failed": 0,
+   "skipped": 0,
+   "quotaExhausted": false,
+   "results": [
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Away-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-09-30T20:39:51Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Away-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Away-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Real-Madrid-Champions-League-Jerseys/?page=6"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=lTaynelUM_mBOx9E2hYZ8Q&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-09-30T20:39:51Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Away-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Away-Long-Sleeve-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "referringUrls": [
+        "https://www.stockxjersey.com/Real-Madrid-Champions-League-Jerseys/?page=6"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Away-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Discovered - currently not indexed",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "lastCrawlTime": "不适用",
+     "googleCanonical": "",
+     "userCanonical": "",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "referringUrls": [],
+     "sitemaps": [],
+     "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=YxlcgpBFGaDW3C5xEk2RbA&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Discovered - currently not indexed",
+       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+       "indexingState": "INDEXING_STATE_UNSPECIFIED",
+       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+       "sitemap": [
+        "https://www.stockxjersey.com/sitemap-products.xml"
+       ],
+       "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Away-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-15T23:17:40Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Away-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Away-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=2"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=Re0sMG-FyeGCh9L8j2roZw&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-15T23:17:40Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Away-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Away-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=2"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Kids-Away-Long-Sleeve-Jersey---Fan-Version-Football-Shirt-Regular-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "URL is unknown to Google",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "lastCrawlTime": "不适用",
+     "googleCanonical": "",
+     "userCanonical": "",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "referringUrls": [],
+     "sitemaps": [],
+     "crawledAs": null,
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=MQzi86d4-wQwCgC9qYAUZA&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "URL is unknown to Google",
+       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+       "indexingState": "INDEXING_STATE_UNSPECIFIED",
+       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Womens-Away-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-18T19:13:51Z",
+     "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Womens-Away-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Womens-Away-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=2"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=1RuKgnaSGdoPuImnpBMkVA&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-18T19:13:51Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Womens-Away-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "userCanonical": "https://www.stockxjersey.com/Real-Madrid-202627-7-Vini-Jr.-UCL-Womens-Away-Jersey---Player-Version-Football-Shirt-Slim-Fit-Jersey",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Vini-Jr.-Jerseys/?page=2"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "stoppedReason": null
+}

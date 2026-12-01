@@ -1,0 +1,172 @@
+{
+ "checkedAt": "2026-12-01T03:38:32.391Z",
+ "requestedUrls": [
+  "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Player-Version-Jersey---MARMOUSH-7",
+  "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Fan-Version-Jersey---MARMOUSH-7",
+  "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Fan-Version-Jersey---MARMOUSH-7-Premier-League-Print",
+  "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+  "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Mens-Fan-Version-Jersey---MARMOUSH-7"
+ ],
+ "source": "gsc-api (Search Console urlInspection.index:inspect; ADC webmasters.readonly; StockxJersey only)",
+ "siteUrl": "sc-domain:stockxjersey.com",
+ "quotaBefore": {
+  "httpStatus": 404,
+  "body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 "
+ },
+ "raw": {
+  "structuredContent": {
+   "siteUrl": "sc-domain:stockxjersey.com",
+   "count": 5,
+   "succeeded": 4,
+   "failed": 1,
+   "skipped": 0,
+   "quotaExhausted": false,
+   "results": [
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Player-Version-Jersey---MARMOUSH-7",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-09-26T14:17:28Z",
+     "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Player-Version-Jersey---MARMOUSH-7",
+     "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Player-Version-Jersey---MARMOUSH-7",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=Pl8LpZqUxdGdgSi_za5K4Q&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-09-26T14:17:28Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Player-Version-Jersey---MARMOUSH-7",
+       "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Player-Version-Jersey---MARMOUSH-7",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Fan-Version-Jersey---MARMOUSH-7",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-21T09:48:58Z",
+     "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Fan-Version-Jersey---MARMOUSH-7",
+     "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Fan-Version-Jersey---MARMOUSH-7",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=yJ1xkD0cmSGqHPyyKjFEaQ&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-21T09:48:58Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Fan-Version-Jersey---MARMOUSH-7",
+       "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Home-Mens-Fan-Version-Jersey---MARMOUSH-7",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Fan-Version-Jersey---MARMOUSH-7-Premier-League-Print",
+     "verdict": "NEUTRAL",
+     "coverageState": "URL is unknown to Google",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "lastCrawlTime": "不适用",
+     "googleCanonical": "",
+     "userCanonical": "",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+     "referringUrls": [],
+     "sitemaps": [],
+     "crawledAs": null,
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=mY8sE8Qh-JEnw_BbdmF5hw&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "URL is unknown to Google",
+       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+       "indexingState": "INDEXING_STATE_UNSPECIFIED",
+       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-Away-Mens-Player-Version-Jersey-MARMOUSH-7-Premier-League-Print",
+     "error": "response timeout 7000ms"
+    },
+    {
+     "url": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Mens-Fan-Version-Jersey---MARMOUSH-7",
+     "verdict": "NEUTRAL",
+     "coverageState": "Crawled - currently not indexed",
+     "indexingState": "INDEXING_ALLOWED",
+     "lastCrawlTime": "2026-10-06T02:48:46Z",
+     "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Mens-Fan-Version-Jersey---MARMOUSH-7",
+     "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Mens-Fan-Version-Jersey---MARMOUSH-7",
+     "robotsTxtState": "ALLOWED",
+     "pageFetchState": "SUCCESSFUL",
+     "referringUrls": [
+      "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+     ],
+     "sitemaps": [],
+     "crawledAs": "MOBILE",
+     "source": "gsc-api",
+     "apiResult": {
+      "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=sc-domain:stockxjersey.com&id=Y1DWKak4BfIUn1uRhclFfg&utm_medium=link&utm_source=api",
+      "indexStatusResult": {
+       "verdict": "NEUTRAL",
+       "coverageState": "Crawled - currently not indexed",
+       "robotsTxtState": "ALLOWED",
+       "indexingState": "INDEXING_ALLOWED",
+       "lastCrawlTime": "2026-10-06T02:48:46Z",
+       "pageFetchState": "SUCCESSFUL",
+       "googleCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Mens-Fan-Version-Jersey---MARMOUSH-7",
+       "userCanonical": "https://www.stockxjersey.com/Manchester-City-202627-UCL-Away-Mens-Fan-Version-Jersey---MARMOUSH-7",
+       "referringUrls": [
+        "https://www.stockxjersey.com/Manchester-City-Champions-League-Jerseys/?page=3"
+       ],
+       "crawledAs": "MOBILE"
+      },
+      "mobileUsabilityResult": {
+       "verdict": "VERDICT_UNSPECIFIED"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "stoppedReason": null
+}
