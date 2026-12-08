@@ -1,0 +1,89 @@
+{
+  "_comment": "Copy this file and edit per source. All times in seconds. Frame numbers are exact indices at the source fps. No subtitles/text overlays are generated anywhere by this pipeline.",
+  "source": "C:/absolute/path/to/source.mp4",
+
+  "slices": [
+    {
+      "file": "01_Slice1_PrimaryProduct_13s.mp4",
+      "start": 25,
+      "duration": 13,
+      "_note": "Primary product / PDP main-image frame 2"
+    },
+    {
+      "file": "02_Slice2_SecondProduct_22s.mp4",
+      "start": 41,
+      "duration": 22,
+      "_note": "Second product; omit if source has only one product"
+    },
+    {
+      "file": "03_Slice3_Unboxing_25s.mp4",
+      "start": 0,
+      "duration": 25,
+      "_note": "Unboxing; use a full-outfit window and rename if no unboxing exists"
+    }
+  ],
+
+  "full_clean": {
+    "file": "04_Full_Clean_67s.mp4",
+    "duration": 0,
+    "_note": "duration 0 = full source; set to (hard-URL-start - 0.2) if a baked URL must be cut"
+  },
+
+  "concat": [
+    {
+      "file": "05_Montage_UnboxToWear_25s.mp4",
+      "target_duration": 25.0,
+      "segments": [
+        [0, 4],
+        [33, 38],
+        [26, 30],
+        [41, 46],
+        [48, 52],
+        [56, 59]
+      ],
+      "_note": "SEGMENT SUMS MUST EQUAL target_duration. Render refuses a bad plan. Reuse strong windows if the source is short."
+    },
+    {
+      "file": "06_Outreach_15s_Clean.mp4",
+      "target_duration": 15.0,
+      "segments": [
+        [26, 30],
+        [33, 38],
+        [46, 52]
+      ]
+    }
+  ],
+
+  "gifs": [
+    {
+      "file": "07_CustomPrint_6s.gif",
+      "windows": [
+        [26.0, 27.9],
+        [49.7, 51.6]
+      ],
+      "fps": 12,
+      "width": 432,
+      "target_duration": 6.0,
+      "_note": "Windows must be verified clean back-number views. Stretched to 36 frames each; expect ffprobe ~5.93s."
+    }
+  ],
+
+  "keyframes": [
+    { "file": "review_00-27_BackNumber.jpg", "time": 27 },
+    { "file": "review_00-33_FrontDetail.jpg", "time": 33 },
+    { "file": "review_00-49_SecondProduct.jpg", "time": 49 }
+  ],
+
+  "covers": [
+    {
+      "file": "08_Cover_9x16.jpg",
+      "frame": 1510,
+      "_note": "MAIN cover: product-only / back view, NO face. Verify with `frames` command then eyeball the output."
+    },
+    {
+      "file": "09_Cover_Alt_Front_9x16.jpg",
+      "frame": 1260,
+      "_note": "Alternate front view; labelled as alternate in delivery."
+    }
+  ]
+}
