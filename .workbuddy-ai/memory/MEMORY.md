@@ -29,14 +29,14 @@
 - 朝向判定口径：文字自下而上读 → 领口在左 → `rotate(-90)`；自上而下 → 领口在右 → `rotate(90)`；领口在下 → `rotate(180)`。缩略图 <250px 判断不可靠，须大图逐张核对。
 
 ## 已固化能力
-- 用户级 skill `ecom-video-slices`（`C:/Users/52648/.workbuddy-ai/skills/ecom-video-slices/`）：球衣视频切片 9 件套，零新增字幕；封面无脸、背号窗口逐帧确认。
+- 用户级 skill `ecom-video-slices`（`C:/Users/52648/.workbuddy-ai/skills/ecom-video-slices/`）：球衣视频切片 9 件套，零新增字幕；背号窗口逐帧确认。封面按场景区分：社媒切片 9:16 主封面无脸，PDP 封面人脸优先（铁律 #3）。分发包 `C:/Users/52648/Documents/stockxjersey/skill-packages/ecom-video-slices.zip`（自包含、可直接发给同事）。
 - **网红开箱素材剪辑标准（2026-12-08 用户明确）**：不可只交纯产品无脸短版——开头口播 ≥3s + 产品特写 + 结尾口播 ≥3s（含推荐商品环节如 buy from StockXJersey）；口播段须保留音频（`volumedetect` 非静音），不可 `-an`。三段用 `split/asplit + trim/atrim + concat` 拼接。全时长联系表先定位无脸产品窗口（如 Ronaldinho 2002 为 7.5–17s）与口播窗口。详见 `2026-12-08.md`。
 - **Cloudflare / JS 渲染商品页取图（2026-11-24～26 多次验证）**：curl/WebFetch 直取商品页多会 403；Playwright + 本机 Chrome（`executablePath` = `C:/Program Files/Google/Chrome/Application/chrome.exe`，避开缺失的 headless shell）渲染后读 `document.images` 再取 CDN 原图，已用于 uksoccershop、stockxjersey 自有站、footballpatchking、theboutiquesoccer。要点：① 系统代理 `127.0.0.1:51606` 会令部分站 `ERR_TIMED_OUT`，启动加 `--no-proxy-server`、下载用 `curl --noproxy '*'`（2026-11-26 theboutiquesoccer）；② 只按图库容器 class 过滤，排除 `product-card`/推荐图/视频缩略图，且"全部主图"必须渲染后判断，curl HTML 源码只见首图；③ CDN 文件名可能与商品不符（Pedri 图含 lamine_yamal），以容器归属+目视为准；④ `.webp` 后缀可能实为 JPEG，按 `PIL.format` 判断后改后缀即零重压缩。虚拟桌面授权方案已弃用。详见 `2026-11-24.md`、`2026-11-25.md`、`2026-11-26.md`。
 
 ## 批量视频（56 条）最终状态（decided 2026-11-21；2026-11-26 核对）
 - 输出根 `C:/Users/52648/Documents/stockxjersey/media/video/04_切片交付-成套/deliverables_auto/`（2026-11-24 归类前在 `media/deliverables_auto/`，旧路径已失效）。manifest 在 `media/video/_work/_batch/manifest.json`，状态：USABLE 47 / REJECTED 7 / SKIP 2。
 - **47 套可直接使用**（用户 2026-11-21 确认）。2026-11-26 实测现存 46 套：V001（`root__01_Real_Madrid_2627_Home_Player_Version___e72e3e`）及其源片在 media 树中均已不在，原因未知；同名成品仍在 `video/04_切片交付-成套/slices_out/01_Real_Madrid_2627_Home_Player_Version_Enhanced/`。其余 46 套与 manifest 一一对应、240 个 mp4 全部 0 字幕轨。
-- **7 条整体弃用**（烧录中文口播字幕，违反铁律）：V003/V047/V049/V050/V054/V055/V056；产出隔离在 `video/04_切片交付-成套/_rejected_burned_subtitles_20261121/`（未删除，可逆），决策记录 `media/video/_work/_batch/DECISION_burned_subtitles_20261121.md`。
+- **7 条历史弃用**（2026-11-21 因烧录中文字幕整体弃用）：V003/V047/V049/V050/V054/V055/V056；产出隔离在 `video/04_切片交付-成套/_rejected_burned_subtitles_20261121/`（未删除，可逆），决策记录 `media/video/_work/_batch/DECISION_burned_subtitles_20261121.md`。2026-12-08 铁律 #1 写入自有网红素材例外后，若这 7 条属自有网红开箱素材，弃用不再是拒绝依据；恢复须用户明确指定。
 - **2 个 SKIP**：V004（509B 坏文件）、V044（11 分钟 SEO 录屏、无产品）。
 - 两批并存且来源不同：`slices_out/`（2026-11-17/18，50 源）与 `deliverables_auto/`（2026-11-21，56 源）是独立批次，非重复交付；内容有重叠源片，不要混算数量。
 - 另有两次独立单源交付也在 `video/04_切片交付-成套/`：`deliverables_kids2627_20261124/`（三件童装）、`deliverables_gracebarca_20261125/`（双球衣试穿）；各含完整 9 件套 + `_render_report.json`。它们不属于 56 条批次，勿混入统计。
