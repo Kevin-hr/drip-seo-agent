@@ -60,6 +60,10 @@ Use ASCII in filenames; replace spaces with underscores. For non-ASCII product n
 - Main cover: product-only / back of jersey, **no face**, **no burned-in subtitle** — use dense 0.25s frame scans to find subtitle-free instants. Alternate: front view, labelled `_Alt_Front_`.
 - 4:3 from a 9:16 source: do not hard-crop (cuts the back number). Scale the full product into a 4:3 canvas and extend the sides with the source jersey texture.
 
+## PDP cover spec (2026-12-08, iron rule #3)
+
+For product-detail-page image/video covers, **human face outranks product** — pick a clear creator-facing frame over a product-only frame. This differs from the face-free social-slice main cover above. For fixed-ratio containers (e.g. 1083×945), deliver two variants: `cover` (center-crop, no distortion, larger subject — **primary**) and `contain-white` (fit inside with side whitespace, full garment — alternate). See [creator-unboxing-playbook.md](creator-unboxing-playbook.md) §5.
+
 ## Platform versions (2026-12-08)
 
 - Source **native 16:9**: YouTube 16:9 + TikTok 9:16 + Ins 1:1 allowed.
